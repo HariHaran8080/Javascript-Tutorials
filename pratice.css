@@ -1,0 +1,49 @@
+body{
+    background-image: url(images/hack.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+h1{
+    color: aliceblue;
+    /* background-color: black;
+    margin: 2px ;
+    padding: 5px; */
+    font-family:"Press Start 2P" "consolas", sans-serif;
+}
+p{
+    color: #00ff73;
+    font-family: "consolas",sans-serif;
+    border-style: outset;
+    border-width: 10px;
+    border-color: aqua; 
+    border-radius: 20px;
+    padding: 15px;
+    background-color:black; 
+}
+#box1{
+    color: black;
+    width: 300px;
+    height: 100px;
+    background-color:white;
+    border-radius: 2px 2px 2px;
+    border-color: aqua;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-size: 50px;
+    font-weight: 200;
+    text-align: center;
+    animation:mySlide;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+    animation-delay: 1s;
+
+}
+@keyframes mySlide{
+  from{margin-left: 100%;}
+  to{margin-left: 0%;}
+}

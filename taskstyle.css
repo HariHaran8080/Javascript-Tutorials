@@ -1,0 +1,28 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    background-color: grey;
+}
+.container{
+    width: 80%;
+    margin: 0px auto;
+}
+a{
+    text-decoration: none;
+}
+.header-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-wrapper img{
+    margin-right: 30px;
+}
+header{
+    padding: 15px 0px;
+}
